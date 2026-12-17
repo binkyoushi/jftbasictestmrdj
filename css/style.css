@@ -213,14 +213,14 @@
       }
       .stim {
         padding: 14px 18px;
-        text-align: center;
+        text-align: left;
       }
       .stim .em {
         font-size: 88px;
         line-height: 1.1;
       }
       .stim .big {
-        font-size: 40px;
+        font-size: 24px;
         font-weight: 600;
       }
       .stim .rd {
